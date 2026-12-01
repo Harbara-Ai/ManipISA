@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "pair": [
+    "link3",
+    "link5"
+  ],
+  "self_collision_buffer_m": {
+    "link3": -0.01,
+    "link5": -0.01
+  },
+  "geometry_sha256": "1a56a341669c440737f5dd62c61af1cdb417fb55e933abbc05e3a7ae444ab3eb",
+  "urdf_sha256": "7aaa308a1a5b6a213d914db86ba09ddd6252f25cb498ac9a148bfa6c7166a423",
+  "physical_usd_sha256": "5723a835bf5627a935a8dabb3a44447725bd1465243ce791e221b3e990121d63",
+  "source": "official X5 curobo.yml; no local calibration override"
+}

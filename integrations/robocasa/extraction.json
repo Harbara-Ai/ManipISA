@@ -1,0 +1,5 @@
+{
+  "policy_host_sha256": "4c4c0e3d79a3a5676801b99974de2ded6d2b6ff0c986146e3bf9e55445ca9174",
+  "sim_host_sha256": "ef9102d5d31b4013481d1b58b372237df728807fdf55d273a179ad29d1b45090",
+  "note": "Classes extracted; machine setup moved to scripts; official registry/default horizon selection retained."
+}

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="490" viewBox="0 0 1280 490" role="img" aria-labelledby="title desc">
+  <title id="title">ManipISA — Lower Cost, Better Actions</title>
+  <desc id="desc">An instruction interface connects the planner to a robot runtime, with measured feedback closing the loop.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#324b70" stroke-opacity=".055"/></pattern>
+    <marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path d="M0 0L7 3.5L0 7" fill="none" stroke="#48668c" stroke-width="1.3"/></marker>
+  </defs>
+  <rect width="1280" height="490" rx="22" fill="#faf8f4"/>
+  <rect x="690" width="590" height="490" rx="22" fill="url(#grid)"/>
+  <rect x="0" y="0" width="9" height="490" rx="4" fill="#922c27"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="58" y="62" font-size="12" letter-spacing="2.6" fill="#697281">ROBOT-USE AGENTS · STRUCTURED EXECUTION</text>
+    <text x="54" y="157" font-size="79" font-weight="700" letter-spacing="-3"><tspan fill="#922c27">Manip</tspan><tspan fill="#42648c">ISA</tspan></text>
+    <text x="58" y="215" font-size="36" font-family="Georgia, serif" fill="#202c3b">Lower Cost. Better Actions.</text>
+    <text x="59" y="261" font-size="18" fill="#697281">Explicit targets. Measured execution.</text>
+    <text x="59" y="288" font-size="18" fill="#697281">Competitive manipulation with low-cost planners.</text>
+    <path d="M59 327H616" stroke="#dcd9d4"/>
+    <g font-size="13" fill="#465261"><text x="59" y="364">RoboDojo</text><text x="231" y="364">RoboTwin 2.0</text><text x="427" y="364">RoboCasa365</text></g>
+    <g font-size="29" font-weight="700" fill="#922c27"><text x="59" y="403">$0.4592</text><text x="231" y="403">$0.3431</text><text x="427" y="403">$0.6042</text></g>
+    <text x="59" y="440" font-size="12" fill="#7a8088">Reported token API cost per success · DeepSeek Flash/high</text>
+    <g transform="translate(708 106)">
+      <rect width="504" height="250" rx="14" fill="#fff" stroke="#d8dfe7"/>
+      <text x="26" y="34" font-size="11" letter-spacing="1.8" fill="#7c8794">THE PLANNER–RUNTIME INTERFACE</text>
+      <g transform="translate(26 66)">
+        <rect width="118" height="110" rx="9" fill="#eef2f7"/>
+        <text x="17" y="31" font-size="15" font-weight="700" fill="#314a6b">Planner</text>
+        <text x="17" y="58" font-size="12" fill="#62728a">Task decisions</text>
+        <text x="17" y="77" font-size="12" fill="#62728a">Action targets</text>
+      </g>
+      <path d="M152 121H183" stroke="#48668c" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <g transform="translate(191 66)">
+        <rect width="118" height="110" rx="9" fill="#f8eeeb"/>
+        <text x="17" y="31" font-size="15" font-weight="700" fill="#922c27">Instructions</text>
+        <circle cx="25" cy="79" r="4" fill="#922c27"/><circle cx="84" cy="79" r="4" fill="#922c27"/><circle cx="54" cy="51" r="4" fill="#48668c"/>
+        <path d="M25 79L54 51L84 79M25 79H84" fill="none" stroke="#b66a62" stroke-width="1.4"/>
+      </g>
+      <path d="M317 121H348" stroke="#48668c" stroke-width="1.5" marker-end="url(#arrow)"/>
+      <g transform="translate(356 66)">
+        <rect width="122" height="110" rx="9" fill="#eef2f7"/>
+        <text x="17" y="31" font-size="15" font-weight="700" fill="#314a6b">Runtime</text>
+        <text x="17" y="58" font-size="12" fill="#62728a">Solve · execute</text>
+        <text x="17" y="77" font-size="12" fill="#62728a">Track · measure</text>
+      </g>
+      <path d="M417 184V213H85V184" fill="none" stroke="#48668c" stroke-width="1.4" marker-end="url(#arrow)"/>
+      <rect x="150" y="201" width="211" height="23" fill="#fff"/>
+      <text x="164" y="217" font-size="12" fill="#62728a">Visual + measured-state feedback</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,170 @@
+{
+  "align_blocks": {
+    "runtime_task": "align_blocks",
+    "action_limit": 200
+  },
+  "general_pickup": {
+    "runtime_task": "general_pickup",
+    "action_limit": 200
+  },
+  "deposit_coin": {
+    "runtime_task": "deposit_coin",
+    "action_limit": 300
+  },
+  "insert_key": {
+    "runtime_task": "insert_key",
+    "action_limit": 300
+  },
+  "solve_equation": {
+    "runtime_task": "solve_equation",
+    "action_limit": 300
+  },
+  "plug_in_charger": {
+    "runtime_task": "plug_in_charger",
+    "action_limit": 400
+  },
+  "pour_liquid_into_cup": {
+    "runtime_task": "pour_liquid_into_cup",
+    "action_limit": 400
+  },
+  "stack_blocks_by_language": {
+    "runtime_task": "stack_blocks_by_language",
+    "action_limit": 400
+  },
+  "swap_T": {
+    "runtime_task": "swap_T",
+    "action_limit": 400
+  },
+  "fold_clothes": {
+    "runtime_task": "fold_clothes",
+    "action_limit": 500
+  },
+  "insert_tubes": {
+    "runtime_task": "insert_tubes",
+    "action_limit": 500
+  },
+  "play_Xylophone": {
+    "runtime_task": "play_Xylophone",
+    "action_limit": 500
+  },
+  "stack_blocks": {
+    "runtime_task": "stack_blocks",
+    "action_limit": 550
+  },
+  "make_kong": {
+    "runtime_task": "make_kong",
+    "action_limit": 600
+  },
+  "pour_balls_into_vase": {
+    "runtime_task": "pour_balls_into_vase",
+    "action_limit": 600
+  },
+  "push_T": {
+    "runtime_task": "push_T",
+    "action_limit": 600
+  },
+  "fill_egg_holder": {
+    "runtime_task": "fill_egg_holder",
+    "action_limit": 700
+  },
+  "match_and_pick_from_conveyor": {
+    "runtime_task": "match_and_pick_from_conveyor",
+    "action_limit": 700
+  },
+  "pick_from_conveyor_by_image": {
+    "runtime_task": "pick_from_conveyor_by_image",
+    "action_limit": 700
+  },
+  "press_by_number": {
+    "runtime_task": "press_by_number",
+    "action_limit": 700
+  },
+  "put_bottles_into_dustbin": {
+    "runtime_task": "put_bottles_into_dustbin",
+    "action_limit": 700
+  },
+  "swap_blocks": {
+    "runtime_task": "swap_blocks",
+    "action_limit": 700
+  },
+  "cover_blocks": {
+    "runtime_task": "cover_blocks",
+    "action_limit": 800
+  },
+  "hang_mugs": {
+    "runtime_task": "hang_mugs",
+    "action_limit": 800
+  },
+  "pour_by_language": {
+    "runtime_task": "pour_by_language",
+    "action_limit": 800
+  },
+  "stack_bowls": {
+    "runtime_task": "stack_bowls",
+    "action_limit": 800
+  },
+  "store_laptop_and_headphones": {
+    "runtime_task": "store_laptop_and_headphones",
+    "action_limit": 800
+  },
+  "store_tools_in_toolbox": {
+    "runtime_task": "store_tools_in_toolbox",
+    "action_limit": 900
+  },
+  "organize_table": {
+    "runtime_task": "organize_table",
+    "action_limit": 1000
+  },
+  "sweep_blocks": {
+    "runtime_task": "sweep_blocks",
+    "action_limit": 1000
+  },
+  "arrange_largest_number": {
+    "runtime_task": "arrange_largest_number",
+    "action_limit": 1050
+  },
+  "build_tower": {
+    "runtime_task": "build_tower",
+    "action_limit": 1050
+  },
+  "sort_nesting_dolls_by_size": {
+    "runtime_task": "sort_nesting_dolls_by_size",
+    "action_limit": 1050
+  },
+  "classify_objects": {
+    "runtime_task": "classify_objects",
+    "action_limit": 1100
+  },
+  "classify_objects_by_language": {
+    "runtime_task": "classify_objects_by_language",
+    "action_limit": 1100
+  },
+  "fill_pen_holder": {
+    "runtime_task": "fill_pen_holder",
+    "action_limit": 1100
+  },
+  "play_tic_tac_toe": {
+    "runtime_task": "play_tic_tac_toe",
+    "action_limit": 1100
+  },
+  "play_stacking_toy": {
+    "runtime_task": "play_stacking_toy",
+    "action_limit": 1200
+  },
+  "pack_objects_into_box": {
+    "runtime_task": "pack_objects_into_box",
+    "action_limit": 1300
+  },
+  "make_toast": {
+    "runtime_task": "make_toast",
+    "action_limit": 1400
+  },
+  "imitate_sorting_sequence": {
+    "runtime_task": "imitate_sorting_sequence",
+    "action_limit": 1600
+  },
+  "fasten_screws": {
+    "runtime_task": "fasten_screws",
+    "action_limit": 1900
+  }
+}

@@ -1,0 +1,29 @@
+policy_name: ManipISA
+protocol: ws
+host: 127.0.0.1
+port: null
+bench_name: null
+task_name: null
+ckpt_name: null
+env_cfg_type: null
+seed: null
+action_type: joint
+gpu_id: null
+eval_batch: false
+robot: robodojo_xpl_rgb
+primitives: no-vla
+runtime: codex
+model: deepseek-flash
+max_turns: null
+budget_s: 5400
+images: on-motion
+feedback: rich
+openai_options:
+  max_tokens: 8192
+  nudges: 20
+  extra_body:
+    reasoning_effort: high
+poll_s: 20.0
+wrap_up_s: 30.0
+result_dir: ./results
+reasoning_effort: high
