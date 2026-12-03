@@ -5,6 +5,7 @@
 <h3 align="center">Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents</h3>
 
 <p align="center">
+  <a href="docs/ManipISA.pdf">Paper (PDF)</a> ·
   <a href="#overview">Overview</a> ·
   <a href="#results">Results</a> ·
   <a href="#quick-start">Quick start</a> ·
@@ -119,13 +120,14 @@ assets/          Project presentation figures
 
 ## Citation
 
-The arXiv link and identifier will be added after the preprint is announced.
+Read the [paper (PDF)](docs/ManipISA.pdf). The preprint has been submitted to arXiv; its identifier and permanent arXiv link will be added after announcement.
 
 ```bibtex
 @misc{ye2026manipisa,
   title = {Lower Cost, Better Actions: ManipISA for Open-Weight Robot Agents},
   author = {Ye, Lei and Li, Xin and Wang, Annan and Wang, Zunhan and Yang, Lei and Song, Ziying and Hu, Jingyang and Chen, Xiaotian and Yang, Kehua and Yuen, Chau and Xiong, Jie and Jiang, Hongbo},
-  year = {2026}
+  year = {2026},
+  url = {https://github.com/Harbara-Ai/ManipISA/blob/main/docs/ManipISA.pdf}
 }
 ```
 
